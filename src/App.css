@@ -1,0 +1,31 @@
+#root {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.card1{
+  border: 2px solid blue;
+  /* width: 500px; */
+  height: 200px;
+  border-radius: 5px;
+  padding: 40px;
+  background-image: url("./assets/vector1.png") ,
+  linear-gradient(hsl(244,64%,50%));
+  border: none;
+
+
+}
+
+.card2{
+  border: 2px solid salmon;
+  /* width: 500px; */
+  height:200px ;
+  border-radius: 5px;
+  padding: 40px;
+  background-image:url("./assets/vector1.png") ,
+  linear-gradient(rgba(11,94,61));
+  border: none;
+
+}

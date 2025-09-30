@@ -1,0 +1,111 @@
+[
+  {
+    "id": "TKT-001",
+    "title": "Cannot log in to customer portal",
+    "description": "User receives 'Invalid Credentials' error even with correct password. Tried password reset, no luck.",
+    "customer": "Alice Johnson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-25T08:30:00Z"
+  },
+  {
+    "id": "TKT-002",
+    "title": "Request for new feature: Dark Mode",
+    "description": "Suggestion to implement a dark mode theme for the main application interface.",
+    "customer": "Bob Smith",
+    "priority": "Low",
+    "status": "Pending Review",
+    "createdAt": "2025-09-25T10:15:00Z"
+  },
+  {
+    "id": "TKT-003",
+    "title": "Report: Dashboard data mismatch",
+    "description": "The 'Total Revenue' metric on the main dashboard does not match the report generated yesterday.",
+    "customer": "Charlie Brown",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-25T11:45:00Z"
+  },
+  {
+    "id": "TKT-004",
+    "title": "Need help setting up email notifications",
+    "description": "Customer requires assistance configuring custom email alerts for task completions.",
+    "customer": "Diana Prince",
+    "priority": "Medium",
+    "status": "On Hold",
+    "createdAt": "2025-09-25T14:20:00Z"
+  },
+  {
+    "id": "TKT-005",
+    "title": "Payment processing failed on order #4567",
+    "description": "Transaction failed multiple times. Error message: 'Gateway Timeout'. Please investigate.",
+    "customer": "Ethan Hunt",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-25T16:05:00Z"
+  },
+  {
+    "id": "TKT-006",
+    "title": "Documentation update for API endpoint /users",
+    "description": "The documentation for the /users GET endpoint is missing parameters for pagination.",
+    "customer": "Fiona Glenanne",
+    "priority": "Medium",
+    "status": "Closed",
+    "createdAt": "2025-09-26T09:00:00Z"
+  },
+  {
+    "id": "TKT-007",
+    "title": "Mobile app crashes on startup (Android 14)",
+    "description": "App immediately closes after splash screen on devices running the latest Android version.",
+    "customer": "George Costanza",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2025-09-26T10:30:00Z"
+  },
+  {
+    "id": "TKT-008",
+    "title": "Question about billing cycle dates",
+    "description": "Customer is confused about the start and end dates of their monthly subscription.",
+    "customer": "Hannah Montana",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2025-09-26T12:10:00Z"
+  },
+  {
+    "id": "TKT-009",
+    "title": "UI Bug: Button text cutoff in Safari",
+    "description": "The 'Submit' button text is partially obscured when viewed in Safari browser on Mac OS.",
+    "customer": "Ivan Drago",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-26T14:55:00Z"
+  },
+  {
+    "id": "TKT-010",
+    "title": "Feature enhancement: bulk user import",
+    "description": "Allow importing multiple users via a CSV file instead of adding them one by one.",
+    "customer": "Jane Doe",
+    "priority": "Medium",
+    "status": "Pending Review",
+    "createdAt": "2025-09-26T16:40:00Z"
+  },
+  {
+    "id": "TKT-011",
+    "title": "Server response time is slow",
+    "description": "Reported latency spike when accessing the main data retrieval endpoint.",
+    "customer": "Kyle Reese",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-27T08:15:00Z"
+  },
+  {
+    "id": "TKT-012",
+    "title": "Password reset email not received",
+    "description": "Customer requested a password reset but the email never arrived in their inbox (checked spam).",
+    "customer": "Laura Palmer",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-27T09:35:00Z"
+  }
+  
+]
